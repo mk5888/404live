@@ -111,7 +111,7 @@
 | 工作 | 排程（服务器时区 America/New_York） | 说明 |
 | --- | --- | --- |
 | 上游增量同步 | `0 */3 * * *`（每 3 小时） | `/opt/laqingdan/auto.py`：拉取上游新官员与表态 → 重建 `www/` |
-| GitHub 镜像同步 | 每 2 小时 | `/opt/sync-github.sh`：来源站有变更才 commit & push 到 `main` |
+| GitHub 镜像同步 | 每 2 小时 | 自动同步任务从公开主站抓取最新静态档（剥除 Cloudflare beacon、改相对路径），有变更才 commit & push 到 `main` |
 
 - 本仓库是洛杉矶 VPS 上原始站点的**镜像快照**；请勿直接提交自动生成的数据文件，变更会在下次同步时被覆盖。
 - GitHub Pages 每次 push 后自动重新构建（通常数十秒至一两分钟）。
