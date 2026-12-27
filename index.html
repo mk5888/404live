@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拉清单 · 十八大以来落马官员</title>
+<meta name="description" content="2012 年十八大以来落马官员公开资料索引：按系统、年份、地区浏览，附通报原文链接。">
+<meta name="theme-color" content="#b81f1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%23b81f1a%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-size=%2236%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-family=%22serif%22%3E%E6%B8%85%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div class="kicker">公开资料索引 · 2012 年 11 月十八大以来</div>
+    <h1>拉清单</h1>
+    <div class="hero">
+      <div class="hero-n" id="hero-n">—</div>
+      <div class="hero-t">名落马官员已收录<br><span id="hero-sub">非全量 · 以公开通报为准</span></div>
+    </div>
+    <p class="sub"><span id="updated"></span></p>
+  </div>
+  <nav class="tabs">
+    <a href="#overview" class="tab active" data-tab="overview">总览</a>
+    <a href="#officials" class="tab" data-tab="officials">官员名单</a>
+    <a href="#statements" class="tab" data-tab="statements">表态声明</a>
+    <a href="#about" class="tab" data-tab="about">数据说明</a>
+  </nav>
+</header>
+<main>
+<div class="notice">试运行:历史名单以副部级及以上、军队为主,不是全国处级以上全量。审查调查、处分与刑事判决是不同阶段,不代表已被逮捕或判有罪。<span id="health"></span></div>
+  <section id="overview" class="pane">
+    <div class="cards" id="cards"></div>
+    <h2>最新通报</h2>
+    <ol class="latest" id="latest"></ol>
+    <h2>按系统分类</h2>
+    <div id="catbars" class="bars"></div>
+    <h2>按年份(名单所列公布日期)</h2>
+    <div id="yearbars" class="vbars"></div>
+    <h2>按地区</h2>
+    <div id="regionbars" class="bars small"></div>
+  </section>
+  <section id="officials" class="pane hidden">
+    <div class="filters">
+      <select id="f-cat"><option value="">全部系统</option></select>
+      <select id="f-level"><option value="">全部级别</option></select>
+      <select id="f-year"><option value="">全部年份</option></select>
+      <select id="f-region"><option value="">全部地区</option></select>
+      <input id="f-q" type="search" placeholder="搜索姓名 / 职务 / 单位">
+    </div>
+    <p id="count" class="muted"></p>
+    <div class="tablewrap"><table id="otable"><thead><tr><th>公布日期</th><th>姓名</th><th>职务 / 单位</th><th>级别</th><th>系统</th><th>地区</th><th>状态</th><th>来源</th></tr></thead><tbody></tbody></table></div>
+    <div class="pager"><button id="prev">上一页</button><span id="pageinfo"></span><button id="next">下一页</button></div>
+  </section>
+  <section id="statements" class="pane hidden">
+    <div class="cards" id="scards"></div>
+    <div class="filters">
+      <select id="s-type"><option value="">全部类型</option></select>
+      <input id="s-q" type="search" placeholder="搜索单位 / 姓名 / 标题">
+    </div>
+    <p id="scount" class="muted"></p>
+    <div id="slist"></div>
+  </section>
+  <section id="about" class="pane hidden">
+    <h2>数据说明</h2>
+    <ul class="about">
+      <li><b>覆盖范围</b>:试运行,不完整。首批官网通报采自中纪委中管干部、省管干部栏目,仅为部分近期条目。历史索引来自中文维基百科的十八大后官员名单与军队名单,不是全国处级以上落马总人数。新增新华网江苏频道明确标注一至四级调研员、一至二级巡视员的公开通报,其他职级暂作线索不计入。省、市、县纪委的历史数据尚未系统接入。未明确披露职级时不等同已证实处级以上。</li>
+      <li><b>不是有罪名单</b>:每条保留原来源所列的审查调查、处分或判决状态。被调查不等于被逮捕,也不等于法院已判有罪。只因免职、撤销资格或缺少日期而无法确定的条目暂不计入。</li>
+      <li><b>来源与日期</b>:历史条目为二手资料,未逐条独立核实引文;点“名单来源”可核对原表。日期是名单列示的公布日期,可能是处分日期,不承诺为首次被查日期。按年数字不是当年实际被抓人数。军衔不直接换算行政级别。</li>
+      <li><b>分类</b>:系统和地区按职务文字自动归类,用于浏览,不代表官方认定。多重任职可能造成归类偏差。同名但不同职务者保留为不同条目;明确为同一军队人员的跨表条目合并。</li>
+      <li><b>声明口径</b>:只把已读到正文,能确认发声单位、涉及官员和表态的记录计入“已核实表态”。同一单位对同一官员同一处理阶段的转载不重复计数。一篇报道明确记录多个单位分别开会表态,则按单位分别计数。日期采用会议日期,另列报道日期。新闻检索线索不计入表态总数。</li>
+      <li><b>更新状态</b>:每天定时尝试刷新历史索引和采集新闻线索。中纪委官网当前对自动访问返回 420,因此官网增量尚未跑通;另有新华网江苏频道增量来源。刷新时间只代表生成页面数据的时间,不代表所有来源已更新成功。最新状态在首页显示。</li>
+    </ul>
+  </section>
+
+<div class="l4-ad-wrap"><div class="l4-ad" data-group="all" data-mode="aff"></div></div>
+</main>
+<footer><p class="series">404 系列：<b>拉清单</b> · <a href="https://live404.eu.cc/">大撒币</a> · <a href="https://food404.eu.cc/">食安404</a> · <a href="https://memorie.eu.cc/">记忆404</a></p>试运行 · 数据非全量 · 原始资料请以所列来源为准<p class="disc">免责声明：本站内容整理自中央纪委国家监委、各级纪委监委通报及公开媒体报道，仅作资料索引与公共讨论之用，不构成法律意见或事实认定；涉事人员以有权机关最终认定为准。如有错漏，欢迎指正。</p></footer>
+<script src="app.js"></script>
+<script src="https://404live.eu.cc/ad.js?v=20261225" data-src="https://404live.eu.cc/ads.json?v=20261225" defer></script>
+</body>
+</html>
