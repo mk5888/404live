@@ -1,5 +1,50 @@
 [
  {
+  "name": "金杰",
+  "title": "安徽省阜阳市人大常委会党组副书记、副主任",
+  "level": "副厅级",
+  "category": "人大政协",
+  "region": "安徽",
+  "date": "2026-12-31",
+  "status": "接受安徽省纪委监委纪律审查和监察调查（通报所载）",
+  "source": "安徽省纪委监委通报（新华网转载）",
+  "urls": [
+   "https://www.news.cn/legal/20261231/244bcf65e5764f058ad97d9f9530395e/c.html"
+  ],
+  "source_note": "通报载明其任阜阳市人大常委会副主任（地级市人大常委会副职，副厅级）；阜阳日报2022年1月选举公告可核对任职。",
+  "id": "official:https://www.news.cn/legal/20261231/244bcf65e5764f058ad97d9f9530395e/c.html"
+ },
+ {
+  "name": "周长友",
+  "title": "黑龙江省鹤岗市委原常委、市政府原副市长",
+  "level": "副厅级（曾任）",
+  "category": "地方党政",
+  "region": "黑龙江",
+  "date": "2026-12-31",
+  "status": "开除党籍、开除公职（通报所载）",
+  "source": "黑龙江省纪委监委通报（新华网转载）",
+  "urls": [
+   "https://www.news.cn/legal/20261231/b760d347c6ec43d3a1d173f5375416a9/c.html"
+  ],
+  "source_note": "鹤岗市政府网站领导简历载其曾任鹤岗市委常委、副市长（地级市副职，副厅级）。按曾任职务标注。",
+  "id": "official:https://www.news.cn/legal/20261231/b760d347c6ec43d3a1d173f5375416a9/c.html"
+ },
+ {
+  "name": "谢立品",
+  "title": "广西壮族自治区桂林市政协党组副书记、副主席",
+  "level": "副厅级",
+  "category": "人大政协",
+  "region": "广西",
+  "date": "2026-12-31",
+  "status": "接受广西壮族自治区纪委监委纪律审查和监察调查（通报所载）",
+  "source": "广西壮族自治区纪委监委通报（新华网转载）",
+  "urls": [
+   "https://www.news.cn/legal/20261231/fe0825a4c901410fa03f48875fdecaa4/c.html"
+  ],
+  "source_note": "通报载明其任桂林市政协副主席（地级市政协副职，副厅级）；桂林晚报报道其2025年8月任桂林市副市长。",
+  "id": "official:https://www.news.cn/legal/20261231/fe0825a4c901410fa03f48875fdecaa4/c.html"
+ },
+ {
   "name": "魏晓奎",
   "title": "福建省委原常委、省纪委原书记",
   "level": "副部级（曾任）",
